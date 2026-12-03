@@ -1,3 +1,5 @@
 1|Freelancer|Rohan Sharma|rohan@vit.edu|rohan123
 2|Client|Tech Club|tech@gmail.com|tech123
 3|Freelancer|Sharwari Patil|sharwari@vit.edu|12345
+4|Freelancer|sanika patil|sanika.1251070552@vit.edu|$sanika
+5|Client|ram|ram.patil@vit.edu|$ram
